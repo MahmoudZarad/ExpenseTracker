@@ -13,7 +13,7 @@ Built with **Angular**, **ASP.NET Core**, **Entity Framework Core**, **SQL Serve
 🌐 **Live Application**  
 https://expensetracker-bmr.pages.dev/login
 
-📚 **API / Swagger**  (If AZURE does not work
+📚 **API / Swagger**  ( If AZURE does not work )
 https://expensetracker3.runasp.net/swagger/index.html
 
 📚 **API / Swagger**  
